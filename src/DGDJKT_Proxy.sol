@@ -775,8 +775,8 @@ contract ERC1967Proxy is Proxy {
 // OpenZeppelin Contracts (last updated v5.2.0) (proxy/transparent/ProxyAdmin.sol)
 
 /**
- * @dev This is an auxiliary contract meant to be assigned as the admin of a {TransparentUpgradeableProxy}. For an
- * explanation of why you would want to use this see the documentation for {TransparentUpgradeableProxy}.
+ * @dev This is an auxiliary contract meant to be assigned as the admin of a {DGDJKT_Proxy}. For an
+ * explanation of why you would want to use this see the documentation for {DGDJKT_Proxy}.
  */
 contract ProxyAdmin is Ownable {
     /**
@@ -796,7 +796,7 @@ contract ProxyAdmin is Ownable {
 
     /**
      * @dev Upgrades `proxy` to `implementation` and calls a function on the new implementation.
-     * See {TransparentUpgradeableProxy-_dispatchUpgradeToAndCall}.
+     * See {DGDJKT_Proxy-_dispatchUpgradeToAndCall}.
      *
      * Requirements:
      *
@@ -812,14 +812,14 @@ contract ProxyAdmin is Ownable {
     }
 }
 
-// lib/openzeppelin-contracts/contracts/proxy/transparent/TransparentUpgradeableProxy.sol
+// lib/openzeppelin-contracts/contracts/proxy/transparent/DGDJKT_Proxy.sol
 
-// OpenZeppelin Contracts (last updated v5.2.0) (proxy/transparent/TransparentUpgradeableProxy.sol)
+// OpenZeppelin Contracts (last updated v5.2.0) (proxy/transparent/DGDJKT_Proxy.sol)
 
 /**
- * @dev Interface for {TransparentUpgradeableProxy}. In order to implement transparency, {TransparentUpgradeableProxy}
+ * @dev Interface for {DGDJKT_Proxy}. In order to implement transparency, {DGDJKT_Proxy}
  * does not implement this interface directly, and its upgradeability mechanism is implemented by an internal dispatch
- * mechanism. The compiler is unaware that these functions are implemented by {TransparentUpgradeableProxy} and will not
+ * mechanism. The compiler is unaware that these functions are implemented by {DGDJKT_Proxy} and will not
  * include them in the ABI so this interface must be used to interact with it.
  */
 interface ITransparentUpgradeableProxy is IERC1967 {
@@ -867,7 +867,7 @@ interface ITransparentUpgradeableProxy is IERC1967 {
  * function and the functions declared in {ITransparentUpgradeableProxy} will be resolved in favor of the new one. This
  * could render the `upgradeToAndCall` function inaccessible, preventing upgradeability and compromising transparency.
  */
-contract TransparentUpgradeableProxy is ERC1967Proxy {
+contract DGDJKT_Proxy is ERC1967Proxy {
     // An immutable address for the admin to avoid unnecessary SLOADs before each call
     // at the expense of removing the ability to change the admin once it's set.
     // This is acceptable if the admin is always a ProxyAdmin instance or similar contract
